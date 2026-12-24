@@ -1,0 +1,38 @@
+{
+  "name": "codelexa",
+  "version": "1.0.0",
+  "description": "Talk to a local OAuth-authenticated Codex agent through Amazon Alexa with persistent daily-chat threads.",
+  "main": "server/index.js",
+  "scripts": {
+    "test": "node --test",
+    "start": "node server/cloud.js",
+    "start:alexa": "node scripts/start-alexa.js",
+    "deploy": "node scripts/deploy.js",
+    "alexa": "node scripts/run-dialog.js",
+    "setup:alexa": "node scripts/setup-alexa.js",
+    "setup:desktop": "node scripts/setup-desktop.js",
+    "start:cloud": "node server/cloud.js",
+    "start:agent": "node scripts/start-local-agent.js",
+    "deploy:railway": "node scripts/deploy-railway.js",
+    "setup:agent-startup": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/install-agent-startup.ps1",
+    "remove:agent-startup": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/uninstall-agent-startup.ps1",
+    "start:local": "node server/index.js",
+    "start:desktop-bridge": "node scripts/start-desktop-bridge.js",
+    "setup:desktop-bridge": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/install-desktop-bridge.ps1",
+    "remove:desktop-bridge": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/uninstall-desktop-bridge.ps1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "@openai/codex": "0.150.1",
+    "@openai/codex-sdk": "0.150.1",
+    "ask-sdk-core": "^2.14.0",
+    "ask-sdk-express-adapter": "^2.14.0",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0"
+  }
+}

@@ -1,0 +1,14 @@
+node_modules
+.env
+.codex/
+auth.json
+**/auth.json
+codelexa-chat-sessions.json
+codelexa-chat-sessions.json.lock
+codelexa-chat-sessions.json.*.tmp
+codelexa-worker.lock
+codelexa-status.json
+dexter-health.json
+
+.railway/
+launch-request*.json

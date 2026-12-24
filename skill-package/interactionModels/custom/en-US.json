@@ -1,0 +1,82 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "codex",
+      "intents": [
+        {
+          "name": "DailyChatIntent",
+          "slots": [
+            {
+              "name": "message",
+              "type": "AMAZON.SearchQuery",
+              "samples": [
+                "{message}"
+              ]
+            }
+          ],
+          "samples": [
+            "chat about {message}",
+            "talk about {message}",
+            "discuss {message}",
+            "tell me about {message}",
+            "help me with {message}",
+            "explain {message}",
+            "start a conversation about {message}",
+            "continue our conversation about {message}",
+            "I want to discuss {message}"
+          ]
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        }
+      ],
+      "types": []
+    },
+    "dialog": {
+      "delegationStrategy": "SKILL_RESPONSE",
+      "intents": [
+        {
+          "name": "DailyChatIntent",
+          "delegationStrategy": "SKILL_RESPONSE",
+          "confirmationRequired": false,
+          "prompts": {},
+          "slots": [
+            {
+              "name": "message",
+              "type": "AMAZON.SearchQuery",
+              "confirmationRequired": false,
+              "elicitationRequired": true,
+              "prompts": {
+                "elicitation": "Elicit.DailyChatIntent.message"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "prompts": [
+      {
+        "id": "Elicit.DailyChatIntent.message",
+        "variations": [
+          {
+            "type": "PlainText",
+            "value": "Tell me anything."
+          }
+        ]
+      }
+    ]
+  }
+}

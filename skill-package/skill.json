@@ -1,0 +1,57 @@
+{
+  "manifest": {
+    "manifestVersion": "1.0",
+    "publishingInformation": {
+      "locales": {
+        "en-US": {
+          "name": "Codex",
+          "summary": "Talk to your Codex agent by voice.",
+          "description": "Codelexa lets you start a persistent daily conversation with your local Codex agent from Alexa.",
+          "examplePhrases": [
+            "Alexa, ask Codex to chat about my project",
+            "Alexa, ask Codex to explain the login flow",
+            "Alexa, ask Codex to continue our conversation"
+          ]
+        },
+        "es-MX": {
+          "name": "Codex",
+          "summary": "Habla con tu agente Codex por voz.",
+          "description": "Codelexa permite iniciar una conversación diaria persistente con tu agente Codex local desde Alexa.",
+          "examplePhrases": [
+            "Alexa, abre Codex y habla sobre mi proyecto",
+            "Alexa, pídele a Codex que explique el inicio de sesión",
+            "Alexa, pídele a Codex que continúe nuestra conversación"
+          ]
+        },
+        "es-US": {
+          "name": "Codex",
+          "summary": "Habla con tu agente Codex por voz.",
+          "description": "Codelexa permite iniciar una conversación diaria persistente con tu agente Codex local desde Alexa.",
+          "examplePhrases": [
+            "Alexa, abre Codex y habla sobre mi proyecto",
+            "Alexa, pídele a Codex que explique el inicio de sesión",
+            "Alexa, pídele a Codex que continúe nuestra conversación"
+          ]
+        }
+      },
+      "isAvailableWorldwide": false,
+      "testingInstructions": "Use DailyChatIntent to start a conversation with the local OAuth-backed Codex runtime. The skill is private and requires the configured Alexa user allowlist.",
+      "distributionMode": "PRIVATE"
+    },
+    "apis": {
+      "custom": {
+        "endpoint": {
+          "uri": "https://your-endpoint.example.com/alexa",
+          "sslCertificateType": "Wildcard"
+        }
+      }
+    },
+    "privacyAndCompliance": {
+      "allowsPurchases": false,
+      "usesPersonalInfo": true,
+      "isChildDirected": false,
+      "isExportCompliant": true,
+      "containsAds": false
+    }
+  }
+}
