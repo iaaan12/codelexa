@@ -1,10 +1,8 @@
-<div align="center">
+![Codelexa: talk to Codex through Alexa](.github/cover.webp)
 
 # Codelexa
 
-_A private Amazon Alexa skill for a persistent, read-only Codex daily chat._
-
-</div>
+A private Amazon Alexa skill for a persistent, read-only Codex daily chat.
 
 [![CI](https://github.com/iaaan12/codelexa/actions/workflows/ci.yml/badge.svg)](https://github.com/iaaan12/codelexa/actions/workflows/ci.yml)
 
